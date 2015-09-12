@@ -26,4 +26,11 @@
     * BT (UART이용. Bluetooth)
 
 ## Lib : Chip 구동을 위한 Lib(칩 제조사 제공)
-
+  * misc.c
+  * gpio
+  * rcc
+  * tim
+  * usart
+  * i2c
+  * spi
+  * pwr
