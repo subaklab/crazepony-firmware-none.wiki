@@ -28,7 +28,7 @@
 ## Lib : Chip 구동을 위한 Lib(칩 제조사 제공)
   * misc.c
   * gpio
-  * rcc (real-time clock control)
+  * rcc (real-time clock control),  Reset and Clock Control
   * tim (timer)
   * usart (Universal Synchronous Asynchronous Receiver Transmitter)
   * i2c
