@@ -1,3 +1,6 @@
+# 참고자료
+ * [STM32F103 Datasheet](http://www.st.com/web/en/resource/technical/document/datasheet/CD00161566.pdf)
+
 # Code 분석
 
 ## Control : NRF에서 Data 받는 처리
