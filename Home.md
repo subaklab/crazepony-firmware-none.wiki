@@ -1,6 +1,6 @@
 # Code 분석
 
-## Control : Feedback control
+## Control : NRF에서 Data 받는 처리
 
 ## Driver : Drone과 연결된 장치들을 위한
     * LED
