@@ -7,7 +7,7 @@
     * HMC5883L
       * 3축 Digital Compass
     * MPU6050 6축 ((Gyro + Accelerometer) MEMS MotionTracking™ Devices)
-      * http://43zrtwysvxb2gf29r5o0athu.wpengine.netdna-cdn.com/wp-content/uploads/2014/12/mpu-6000-family-diagram.png
+      * ![MPU6050](http://43zrtwysvxb2gf29r5o0athu.wpengine.netdna-cdn.com/wp-content/uploads/2014/12/mpu-6000-family-diagram.png)
       * http://www.invensense.com/products/motion-tracking/6-axis/mpu-6050/
     * Motor (Pulse Width Modulation)
       * pulse로 모터 조정(ESC와 비슷한 역할)
