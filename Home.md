@@ -15,8 +15,9 @@
     * MPU6050이랑 붙여서 사용하는 방법도 있다는데. 한방에 해결..?
   * MPU6050 6축 ((Gyro + Accelerometer) MEMS MotionTracking™ Devices)
       * ![MPU6050](http://43zrtwysvxb2gf29r5o0athu.wpengine.netdna-cdn.com/wp-content/uploads/2014/12/mpu-6000-family-diagram.png)
-      * http://www.invensense.com/products/motion-tracking/6-axis/mpu-6050/
+      * [MPU-6050](http://www.invensense.com/products/motion-tracking/6-axis/mpu-6050/)
 * Motor (Pulse Width Modulation)
+      * [MPU-6050 Datasheet](http://store.invensense.com/ProductDetail/MPU6050-InvenSense-Inc/422200&pid=1135)
   * pulse로 모터 조정(ESC와 비슷한 역할)
   * ms5611 
     * Barometric, 기압
